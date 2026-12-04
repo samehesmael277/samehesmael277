@@ -1,7 +1,5 @@
-<h1 align="center">Hi 👋, I'm Sameh Esmael</h1>
-<h3 align="center">Senior Mobile Developer | Android & iOS Specialist | Kotlin Multiplatform Expert</h3>
-<p align="center">3+ Years of Professional Mobile Development | Building Scalable, Secure, High-Performance Applications</p>
-<p align="center">FinTech & Real-Time Systems Specialist | 10K+ Active Users | 99% Crash-Free Rate | 99.2% Uptime</p>
+<h1 align="center">Hi, I'm Sameh Esmael</h1>
+<h3 align="center">Android Developer | Kotlin & KMP | Mobile Systems</h3>
 
 <br><br>
 
@@ -16,16 +14,11 @@
 
 <br>
 
-## 🎯 About Me
+## About
 
-Senior Mobile Developer with **3+ years** of professional experience building production-grade native Android and cross-platform mobile applications. Specialized in:
+I work on Android development, mostly with Kotlin. Built a few apps that have real users. Interested in building reliable systems, especially ones that handle real-time data or financial transactions. Have experience shipping products end-to-end—architecture, performance optimization, dealing with edge cases.
 
-✅ **Native Android Development** - Expert in Kotlin, Jetpack Compose, Clean Architecture  
-✅ **iOS Development** - Cross-platform expertise directing iOS teams (95% feature parity)  
-✅ **Kotlin Multiplatform (KMP)** - Building unified Android & iOS apps with shared business logic  
-✅ **Real-Time Systems** - Socket.io, Firebase, live tracking, real-time messaging  
-✅ **FinTech & Payment Integration** - Secure payment systems, transaction handling  
-✅ **Performance & Security** - 75% performance improvements, 60% crash rate reduction  
+Main focus: Android native development, cross-platform work with KMP, some iOS coordination. Currently interested in systems that need to handle large user bases and complex state management.
 
 ### 📱 Featured Projects
 
@@ -49,36 +42,21 @@ Senior Mobile Developer with **3+ years** of professional experience building pr
 - Invoice & financial tracking for merchants
 - Google Play: [Elmagdsale](https://play.google.com/store/apps/details?id=com.matger.elmagdsale)
 
-### 🏆 Key Achievements
+### Experience
 
-- Shipped **10+ production applications** on Google Play Store & iOS App Store
-- Served **10K+ active users** with **99% crash-free rate**
-- **75% performance improvement** on legacy Android applications
-- **60% crash rate reduction** through rigorous testing & optimization
-- **95% feature parity** across Android & iOS platforms
-- Successfully directed **cross-platform team collaboration**
-- **30% velocity increase** using AI-assisted development (Claude)
+Worked on a few shipped products. Zonak handles 10K+ users across delivery and ride-sharing. Cordr is a ride-hailing platform I helped architect from scratch—learned a lot about real-time systems and coordination between mobile and backend. Spent time modernizing legacy code, which involved going from Java/XML to Kotlin/Compose and seeing significant performance gains.
+
+Also worked on cross-platform development with KMP, which is interesting when you need Android and iOS to share business logic while keeping native UIs.
 
 <br>
 
-### 💼 Professional Experience
+### Work
 
-**Senior Android Developer** @ Zonak (Dec 2023 – Present)
-- Modernized legacy Java/XML app to Kotlin/Jetpack Compose
-- Developed real-time GPS navigation for 500+ active riders
-- Implemented gamification features (35% engagement increase)
-- Refactored to Clean Architecture (20% → 80% test coverage)
+**Zonak** - Modernized a delivery app from Java/XML to Kotlin/Compose. Built the rider app with real-time GPS tracking. Worked on payment systems and gamification features that increased engagement.
 
-**Senior Android Developer** @ Cordr (Freelance Project)
-- Built production ride-hailing platform from concept to launch
-- Engineered real-time matching engine (500+ concurrent users)
-- Directed iOS development ensuring 95% feature parity
-- Implemented Socket.io-based real-time features
+**Cordr** - Built a ride-hailing platform handling real-time matching and coordination. Implemented Socket.io for live updates, handled payment integration, coordinated Android and iOS development.
 
-**Android Developer** @ Tawajood (Part-Time)
-- Delivered 5+ production Android apps (99% crash-free)
-- Refactored 3 legacy Java/XML codebases to modern Kotlin/Compose
-- Successfully republished 4 rejected Play Store apps (policy compliance)
+**Tawajood** - Shipped several apps, refactored legacy codebases, dealt with Play Store policy issues.
 
 <br>
 
@@ -173,31 +151,9 @@ Faculty of Computing & Artificial Intelligence - Beni Suef University (2021-2025
 
 <br>
 
-## 💡 Key Skills Summary
-- **Languages:** Kotlin (Expert), Java (Expert), Swift (Experienced), Python, C++, PHP, Node.js
-- **Android:** Android SDK, Jetpack Compose, Material Design, Jetpack Libraries, Clean Architecture, MVVM/MVI
-- **Cross-Platform:** Kotlin Multiplatform (KMP), Native iOS direction
-- **Real-Time:** Socket.io, Firebase Real-time, Redis, WebSocket
-- **Databases:** Room, SQLite, Firebase Firestore, PostgreSQL, MySQL
-- **APIs & Integration:** REST APIs, Retrofit, OkHttp, Firebase, Payment Gateways
-- **Security:** Encryption, Secure Authentication, Biometric Authentication, Secure Coding Practices
-- **DevOps:** Git, CI/CD Pipelines, Gradle, Automated Testing
-- **Domain Expertise:** FinTech, Banking, Real-Time Communication, E-Commerce, Delivery Platforms
+## Stack
+
+Kotlin and Java. Android SDK, Jetpack Compose for UI. Firebase for backend/real-time. Some Swift when working with iOS. KMP for cross-platform. Comfortable with REST APIs, local databases (Room, SQLite), security patterns. Git, basic CI/CD.
 
 <br>
 
-## 🚀 Currently Interested In
-- Advanced Kotlin Multiplatform Development
-- Real-Time Communication Systems
-- Mobile Banking & FinTech Applications
-- Performance Optimization at Scale
-- Mentoring Junior Developers
-
-<br>
-
----
-
-<p align="center">
-  <i>🎯 Open to opportunities: Senior Android Developer | Full-Stack Mobile Developer | FinTech Specialist</i><br>
-  <i>📧 Reach out: samehesmael277@gmail.com | +201008303398</i>
-</p>
