@@ -62,7 +62,7 @@ Also worked on cross-platform development with KMP, which is interesting when yo
 
 ## 🎓 Education
 **Bachelor's Degree in Computing & Artificial Intelligence**  
-Faculty of Computing & Artificial Intelligence - Beni Suef University (2021-2025)
+Faculty of Computing & Artificial Intelligence - Beni Suef University
 
 <br>
 
